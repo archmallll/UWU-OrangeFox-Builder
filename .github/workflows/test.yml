@@ -26,5 +26,5 @@ jobs:
         BUILD_TARGET: 'boot'
         TG_CHAT_ID: '${{ secrets.TG_CHAT_ID }}'
         TG_TOKEN: '${{ secrets.TG_TOKEN }}'
-        MAINTAINER_URL: 'https://i.ibb.co.com/Zz7X2Kpy/1798268094983.jpg'
+        MAINTAINER_URL: 'https://i.ibb.co.com/nNrVsphR/maintainer.png'
         GH_RELEASE: 'true'
