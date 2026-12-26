@@ -6,7 +6,7 @@
 [![](https://img.shields.io/github/actions/workflow/status/UWU-TEAM/UWU-OrangeFox-Builder/test.yml?style=for-the-badge&color=fee4d0&logo=githubactions&logoColor=fee4d0)](https://github.com/UWU-TEAM/UWU-OrangeFox-Builder/actions/workflows/test.yml)
 [![](https://img.shields.io/github/issues/UWU-TEAM/UWU-OrangeFox-Builder?style=for-the-badge&color=fee4d0&logo=files&logoColor=fee4d0)](https://github.com/UWU-TEAM/UWU-OrangeFox-Builder/issues)
 [![](https://img.shields.io/github/stars/UWU-TEAM/UWU-OrangeFox-Builder?style=for-the-badge&color=fee4d0&logo=starship&logoColor=fee4d0)](https://github.com/UWU-TEAM/UWU-OrangeFox-Builder/stargazers)
-[![](https://img.shields.io/github/forks/UWU-TEAM/UWU-OrangeFox-Builder?style=for-the-badge&color=fee4d0&logo=git&logoColor=fee4d0)](https://github.com/UWU-TEAM/UWU-OrangeFox-Builder/network/members)
+[![](https://img.shields.io/github/forks/UWU-TEAM/UWU-OrangeFox-Builder?style=for-the-badge&color=fee4d0&logo=git&logoColor=fee4d0)](https://github.com/UWU-TEAM/UWU-OrangeFox-Builder/stargazers)
 [![](https://img.shields.io/github/license/UWU-TEAM/UWU-OrangeFox-Builder?style=for-the-badge&color=fee4d0&logo=apache&logoColor=fee4d0)](https://github.com/UWU-TEAM/UWU-OrangeFox-Builder/blob/main/LICENSE)
 [![](https://img.shields.io/github/v/release/UWU-TEAM/UWU-OrangeFox-Builder?style=for-the-badge&color=fee4d0&logo=github&logoColor=fee4d0)](https://github.com/UWU-TEAM/UWU-OrangeFox-Builder/releases/latest)
 [![](https://img.shields.io/github/last-commit/UWU-TEAM/UWU-OrangeFox-Builder?style=for-the-badge&color=fee4d0&logo=codeigniter&logoColor=fee4d0)](https://github.com/UWU-TEAM/UWU-OrangeFox-Builder/commits/main/)
