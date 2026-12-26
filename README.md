@@ -6,7 +6,7 @@
 [![](https://img.shields.io/github/actions/workflow/status/UWU-TEAM/UWU-OrangeFox-Builder/test.yml?style=for-the-badge&color=fee4d0&logo=githubactions&logoColor=fee4d0)](https://github.com/UWU-TEAM/UWU-OrangeFox-Builder/actions/workflows/test.yml)
 [![](https://img.shields.io/github/issues/UWU-TEAM/UWU-OrangeFox-Builder?style=for-the-badge&color=fee4d0&logo=files&logoColor=fee4d0)](https://github.com/UWU-TEAM/UWU-OrangeFox-Builder/issues)
 [![](https://img.shields.io/github/stars/UWU-TEAM/UWU-OrangeFox-Builder?style=for-the-badge&color=fee4d0&logo=starship&logoColor=fee4d0)](https://github.com/UWU-TEAM/UWU-OrangeFox-Builder/stargazers)
-[![](https://img.shields.io/github/forks/UWU-TEAM/UWU-OrangeFox-Builder?style=for-the-badge&color=fee4d0&logo=git&logoColor=fee4d0)](https://github.com/UWU-TEAM/UWU-OrangeFox-Builder/forks)
+[![](https://img.shields.io/github/forks/UWU-TEAM/UWU-OrangeFox-Builder?style=for-the-badge&color=fee4d0&logo=git&logoColor=fee4d0)](https://github.com/UWU-TEAM/UWU-OrangeFox-Builder/network/members)
 [![](https://img.shields.io/github/license/UWU-TEAM/UWU-OrangeFox-Builder?style=for-the-badge&color=fee4d0&logo=apache&logoColor=fee4d0)](https://github.com/UWU-TEAM/UWU-OrangeFox-Builder/blob/main/LICENSE)
 [![](https://img.shields.io/github/v/release/UWU-TEAM/UWU-OrangeFox-Builder?style=for-the-badge&color=fee4d0&logo=github&logoColor=fee4d0)](https://github.com/UWU-TEAM/UWU-OrangeFox-Builder/releases/latest)
 [![](https://img.shields.io/github/last-commit/UWU-TEAM/UWU-OrangeFox-Builder?style=for-the-badge&color=fee4d0&logo=codeigniter&logoColor=fee4d0)](https://github.com/UWU-TEAM/UWU-OrangeFox-Builder/commits/main/)
@@ -62,7 +62,7 @@ jobs:
 - Finally, run the workflow you just wrote.
 ## Inputs
 | input               | required | description | example value |
-|---------------------|----------|-------------|---------|
+|---------------------|-------------|-------------|---------|
 | USER_NAME | true | Name in GitHub Account | Your Name |
 | USER_EMAIL | true | E-mail in GitHub Account | abcdefg@gmail.com |
 | KERNEL_TREE | false | URL of Android kernel source code for your phone | https://github.com/username/project |
@@ -76,7 +76,7 @@ jobs:
 | COMMON_TREE | false | URL Common Tree On Your Device | https://github.com/username/project |
 | COMMON_BRANCH | false | Branch On Your Common Tree | 12.1 |
 | COMMON_PATH | false | Path On Your Common Directory | common/vivo/1938 |
-| MAINTAINER_URL | false | Image size must be 192x192 | https://github.com/username/project |
+| MAINTAINER_URL | false | Direct photo URL; automatically converted to a centered 192x192 PNG | https://github.com/username/project |
 | GH_RELEASE | true | Upload Build To Github Release | Default is [false] |
 | TG_CHAT_ID | false | Telegram Chat ID (secrets) | -123456789 |
 | TG_TOKEN | false | Telegram Bot Token (secrets) | 123456:12345678987654321 |

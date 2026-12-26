@@ -36,7 +36,7 @@ inputs:
     required: false
     default: 'kernel/vivo/1938'
   DEVICE_TREE:
-    description: 'OrangeFox Device Tree'
+    description: 'Orangefox Device Tree'
     required: true
     default: 'https://github.com/UntuKemeng/ORF_device_vivo_1938'
   DEVICE_TREE_BRANCH:
@@ -68,7 +68,7 @@ inputs:
     required: false
     default: 'common/vivo/1938'
   MAINTAINER_URL:
-    description: 'Image size must be 192x192'
+    description: 'Direct photo URL; converted to 192x192 PNG'
     required: true
     default: 'https://i.ibb.co.com/8gyjXq06/maintainer.png'
   GH_RELEASE:
@@ -106,7 +106,7 @@ runs:
     - name: 🏢 Build Environment
       shell: bash
       run: |
-        sudo apt-get install apt-utils aria2 figlet -y
+        sudo apt-get install apt-utils aria2 figlet imagemagick -y
         git clone https://github.com/akhilnarang/scripts.git -b master .sc
         sudo bash .sc/setup/android_build_env.sh
         sudo apt-get install python3-all-dev libtinfo6 libncurses6 libncurses-dev libncurses5-dev lsb-release lsb-base
@@ -116,6 +116,7 @@ runs:
       env:
         TG_CHAT_ID: ${{ inputs.TG_CHAT_ID }}
         TG_TOKEN: ${{ inputs.TG_TOKEN }}
+        MAINTAINER_URL: ${{ inputs.MAINTAINER_URL }}
         GITHUB_ACTION_PATH: ${{ github.action_path }}
       run: |
         source config.sh
@@ -149,10 +150,13 @@ runs:
             echo -e ${cya} "Adding lptools Library..."
             git clone https://github.com/phhusson/vendor_lptools external/lptools
         fi
-        if [[ ! -z "${{ inputs.MAINTAINER_URL }}" ]]; then
+        if [[ -n "$MAINTAINER_URL" ]]; then
             echo -e ${cya} "Change Maintainer Profile..."
-            wget ${{ inputs.MAINTAINER_URL }} -O ${GITHUB_ACTION_PATH}/maintainer.png
-            cp -r ${GITHUB_ACTION_PATH}/maintainer.png bootable/recovery/gui/theme/portrait_hdpi/images/Default/About
+            MAINTAINER_SOURCE="${GITHUB_ACTION_PATH}/maintainer-source"
+            MAINTAINER_IMAGE="${GITHUB_ACTION_PATH}/maintainer.png"
+            wget --quiet --output-document="$MAINTAINER_SOURCE" "$MAINTAINER_URL"
+            convert "$MAINTAINER_SOURCE" -resize '192x192^' -gravity center -extent 192x192 -strip "$MAINTAINER_IMAGE"
+            cp "$MAINTAINER_IMAGE" bootable/recovery/gui/theme/portrait_hdpi/images/Default/About/maintainer.png
         fi
         if [[ ! -z "${{ inputs.KERNEL_TREE }}" ]]; then
             echo -e ${cya} "Clonning Kernel Tree..."
