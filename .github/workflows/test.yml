@@ -20,7 +20,7 @@ jobs:
         USER_NAME: 'malnarchy'
         USER_EMAIL: 'malnarchy@proton.me'
         DEVICE_TREE: 'https://github.com/archmallll/device_xiaomi_ice-orfx.git'
-        DEVICE_TREE_BRANCH: 'orfx-12.1'
+        DEVICE_TREE_BRANCH: 'fox_12.1'
         DEVICE_PATH: 'device/xiaomi/ice'
         DEVICE_NAME: 'ice'
         BUILD_TARGET: 'boot'
